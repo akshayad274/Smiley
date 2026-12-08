@@ -26,6 +26,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
+<img width="1652" height="903" alt="Screenshot 2026-12-08 084217" src="https://github.com/user-attachments/assets/c07d1eb1-df46-4b96-af6e-9c45ef7c4be2" />
 
 
 
